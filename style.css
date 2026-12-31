@@ -1,0 +1,731 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 10% 10%, #f9d9dd 0, transparent 35%),
+        radial-gradient(circle at 90% 90%, #f4d9c8 0, transparent 35%),
+        #fff8f3;
+    color: #735452;
+    font-family: 'Comfortaa', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    overflow-x: hidden;
+}
+
+.app {
+    width: 100%;
+    max-width: 760px;
+    min-height: 780px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 38px;
+    box-shadow: 0 25px 90px rgba(140, 91, 91, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 65px 75px;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome {
+    width: 100%;
+    text-align: center;
+    animation: appear 1s ease;
+}
+
+.subtitle {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #bd8889;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    line-height: 1.15;
+    color: #a76e73;
+    margin-bottom: 22px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 310px;
+    margin: 0 auto;
+    color: #917775;
+}
+
+.gift {
+    font-size: 85px;
+    margin: 35px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+button {
+    border: none;
+    width: 100%;
+    padding: 19px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #d99a9c, #bd777f);
+    color: white;
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(189, 119, 127, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(189, 119, 127, 0.35);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.footer {
+    font-size: 11px;
+    color: #b89591;
+    margin-top: 25px;
+}
+
+.decoration {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 35px;
+    opacity: 0.7;
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translate(0, -50px) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.65;
+    }
+    25% {
+        transform: translate(25px, 25vh) rotate(90deg);
+    }
+    50% {
+        transform: translate(-20px, 50vh) rotate(180deg);
+        opacity: 0.5;
+    }
+    75% {
+        transform: translate(30px, 75vh) rotate(270deg);
+    }
+    100% {
+        transform: translate(-15px, 110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 420px) {
+    .app {
+        min-height: 600px;
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+}
+.award-screen {
+    width: 100%;
+    text-align: center;
+    animation: appear 0.6s ease;
+}
+
+.award-count {
+    color: #bd8889;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.award-icon {
+    font-size: 85px;
+    margin: 20px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+.award-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #a76e73;
+    margin-bottom: 20px;
+}
+
+.award-description {
+    font-size: 14px;
+    color: #917775;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.award-progress {
+    width: 100%;
+    height: 6px;
+    background: #f3e3df;
+    border-radius: 20px;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+.award-progress-fill {
+    height: 100%;
+    background: #d99a9c;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.final-letter {
+    background: #fff5f1;
+    border: 1px solid #f1dcd6;
+    border-radius: 22px;
+    padding: 22px;
+    color: #806967;
+    font-size: 14px;
+    line-height: 2;
+    margin: 25px 0;
+}
+
+.secondary-button {
+    margin-top: 12px;
+    background: #f0dfda;
+    color: #a76e73;
+    box-shadow: none;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+    }
+
+    .app {
+        max-width: none;
+        min-height: calc(100svh - 16px);
+        padding: 45px 24px;
+        border-radius: 28px;
+    }
+
+    h1 {
+        font-size: 58px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .award-title {
+        font-size: 38px;
+    }
+
+    .award-description {
+        font-size: 15px;
+    }
+}
+/* Декоративное оформление */
+
+.app {
+    background:
+        radial-gradient(
+            circle at 5% 5%,
+            rgba(244, 194, 194, 0.18),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 95% 95%,
+            rgba(230, 190, 170, 0.2),
+            transparent 30%
+        ),
+        #fffdfb;
+}
+
+/* Внутренняя рамка */
+
+.app::after {
+    content: "";
+    position: absolute;
+    inset: 14px;
+    border: 1px solid rgba(195, 139, 139, 0.18);
+    border-radius: 29px;
+    pointer-events: none;
+}
+
+/* Декоративные уголки */
+
+.app::before {
+    content: "✿";
+    position: absolute;
+    top: 28px;
+    left: 32px;
+    font-size: 45px;
+    color: #e8b6b5;
+    opacity: 0.55;
+    pointer-events: none;
+}
+
+.welcome,
+.award-screen {
+    position: relative;
+    z-index: 1;
+}
+
+/* Новое оформление письма */
+
+.final-letter {
+    background: linear-gradient(
+        145deg,
+        #fff9f5,
+        #fff0ed
+    );
+
+    border: 1px solid #efd8d1;
+    border-radius: 24px;
+    padding: 32px 28px;
+
+    box-shadow:
+        0 12px 35px rgba(160, 105, 105, 0.08),
+        inset 0 0 25px rgba(255, 255, 255, 0.8);
+
+    font-size: 15px;
+    line-height: 2.1;
+    position: relative;
+}
+
+.final-letter::before {
+    content: "✧  ✿  ✧";
+    display: block;
+    color: #ce9999;
+    font-size: 23px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.final-letter::after {
+    content: "♡";
+    display: block;
+    color: #ce9999;
+    font-size: 28px;
+    margin-top: 15px;
+    text-align: center;
+}
+/* FINAL LETTER REDESIGN */
+
+.final-screen {
+    max-width: 580px;
+    margin: auto;
+}
+
+.final-kicker {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #bd8889;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.final-seal {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(145deg, #e8b4b1, #c77f85);
+    color: white;
+    font-size: 27px;
+
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(190, 120, 130, 0.25);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+.final-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    line-height: 1.2;
+    color: #98666a;
+    margin-bottom: 30px;
+}
+
+.letter-paper {
+    position: relative;
+    padding: 38px 35px;
+
+    background:
+        radial-gradient(
+            ellipse at top left,
+            rgba(245, 220, 207, 0.4),
+            transparent 55%
+        ),
+        #fffaf5;
+
+    border: 1px solid #ead8cd;
+    border-radius: 8px 8px 25px 8px;
+
+    box-shadow: 0 15px 40px rgba(130, 90, 80, 0.10);
+
+    text-align: left;
+    color: #806967;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.letter-decoration {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.letter-greeting {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #a76e73;
+    margin-bottom: 18px !important;
+}
+
+.letter-paper p {
+    margin-bottom: 17px;
+}
+
+.letter-signature {
+    text-align: right;
+    margin-top: 30px;
+    color: #a47a78;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.letter-signature span {
+    color: #bd777f;
+    font-weight: 600;
+}
+
+.final-screen button {
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .final-heading {
+        font-size: 34px;
+    }
+
+    .letter-paper {
+        padding: 27px 22px;
+        font-size: 13px;
+    }
+}
+/* FALLING PETALS */
+
+body {
+    position: relative;
+}
+
+.app {
+    z-index: 1;
+}
+
+.petal-layer {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.petal {
+    position: absolute;
+    top: -50px;
+    color: #d99aab;
+    opacity: 0;
+    animation: petalFall linear infinite;
+    user-select: none;
+    filter: blur(0.3px);
+}
+
+.welcome,
+.award-screen {
+    position: relative;
+    z-index: 3;
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translate3d(0, -50px, 0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: translate3d(45px, 50vh, 0) rotate(180deg);
+        opacity: 0.5;
+    }
+
+    90% {
+        opacity: 0.4;
+    }
+
+    100% {
+        transform: translate3d(-35px, 110vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .petal {
+        animation: none;
+        display: none;
+    }
+}
+/* Плавное появление экранов */
+.award-screen,
+.welcome {
+    animation: screenAppear 0.7s ease both;
+}
+
+@keyframes screenAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+/* Анимация финального письма */
+.final-seal {
+    animation: sealAppear 0.8s ease both;
+}
+
+.final-heading {
+    animation: textAppear 0.8s ease 0.3s both;
+}
+
+.letter-paper {
+    animation: letterAppear 1s ease 0.6s both;
+}
+
+@keyframes sealAppear {
+    from {
+        opacity: 0;
+        transform: scale(0) rotate(-45deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes textAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Большое финальное письмо */
+.letter-paper {
+    width: min(100%, 620px);
+    box-sizing: border-box;
+    padding: 38px 32px;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px auto;
+}
+
+.letter-greeting {
+    font-size: 23px;
+}
+
+.letter-signature {
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+.final-heading {
+    font-size: clamp(30px, 6vw, 46px);
+}
+
+@media (max-width: 600px) {
+    .letter-paper {
+        padding: 28px 20px;
+        font-size: 16px;
+    }
+}
+/* КОНВЕРТ */
+.envelope-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 650px;
+    padding: 30px 20px;
+    text-align: center;
+    animation: screenAppear 0.8s ease both;
+}
+
+.envelope-title {
+    color: #a65f78;
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.envelope-subtitle {
+    color: #987681;
+    font-size: 15px;
+    margin-bottom: 55px;
+}
+
+.envelope {
+    position: relative;
+    width: min(300px, 80vw);
+    height: 190px;
+    cursor: pointer;
+    perspective: 900px;
+    margin-bottom: 45px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #e9b7c5;
+    border-radius: 8px;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #f5cbd5;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 8px;
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #d997aa;
+    clip-path: polygon(0 0, 100% 0, 50% 62%);
+    transform-origin: top;
+    transition: transform 0.9s ease;
+    z-index: 4;
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 35px;
+    z-index: 5;
+    transition: opacity 0.4s ease;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope.open .envelope-heart {
+    opacity: 0;
+}
+
+.envelope-hint {
+    color: #a66c80;
+    font-size: 14px;
+    animation: hintPulse 2s ease-in-out infinite;
+}
+
+@keyframes hintPulse {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+}
+
+.envelope-screen .letter-paper {
+    display: none;
+}
+/* ВЫЕЗЖАЮЩЕЕ ПИСЬМО */
+.envelope {
+    overflow: visible;
+}
+
+.letter-preview {
+    position: absolute;
+    left: 10%;
+    bottom: 10px;
+    width: 80%;
+    height: 145px;
+    box-sizing: border-box;
+    background: #fffaf5;
+    border: 1px solid #e8c9c8;
+    border-radius: 5px;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    color: #a65f78;
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+
+    transform: translateY(0);
+    transition:
+        transform 1.2s cubic-bezier(.2,.8,.2,1),
+        box-shadow 1s ease;
+}
+
+.envelope.open .letter-preview {
+    transform: translateY(-145px);
+    box-shadow: 0 12px 25px #9d647733;
+}
